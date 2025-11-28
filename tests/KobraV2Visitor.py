@@ -1,4 +1,4 @@
-# Generated from KobraV2.g4 by ANTLR 4.13.2
+# Generated from src/KobraV2.g4 by ANTLR 4.13.2
 from antlr4 import *
 if "." in __name__:
     from .KobraV2Parser import KobraV2Parser
